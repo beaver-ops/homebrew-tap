@@ -6,23 +6,23 @@ class Beaver < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.2.0/beaver-darwin-arm64.tar.gz"
-      sha256 "602047430d9b52a6df8c678bcb09609e022b3a30c5c410324695b9d350166f1e"
+      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.3.0/beaver-darwin-arm64.tar.gz"
+      sha256 "864fac08a53d6186aac12d90bd73e69fb1d1d8d7d125d8c12093a5d61cc0b9ef"
     end
     on_intel do
-      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.2.0/beaver-darwin-x64.tar.gz"
-      sha256 "ccbac60a1cf7fa5f7b98a24e43be62e7fc15e6ac6c5c23b21e1a3008323dcb73"
+      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.3.0/beaver-darwin-x64.tar.gz"
+      sha256 "0546cd712fce5da4f192a28e8fcd5d43a4fdfd866640268c9dc2e74f7dbf63d4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.2.0/beaver-linux-arm64.tar.gz"
-      sha256 "9d77d306a2e3a725d07bdb58849f10e34c53d605a019d2ecbd8316c2fa201a8a"
+      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.3.0/beaver-linux-arm64.tar.gz"
+      sha256 "e1fd2accf10e92db4c13a008933401f89aac7edd4ecedbc2e052f486fb3e11de"
     end
     on_intel do
-      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.2.0/beaver-linux-x64.tar.gz"
-      sha256 "dc761b9d907ec2a5593eb8c45a03634118db61abef42496b061cb98c63f4d0a9"
+      url "https://github.com/beaver-ops/beaver-cli/releases/download/v1.3.0/beaver-linux-x64.tar.gz"
+      sha256 "53c20b770210e0d4b2b7e77d3143d46f5da31ba2c7dfe59d8f668def8782784f"
     end
   end
 
